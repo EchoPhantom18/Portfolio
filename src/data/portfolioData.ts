@@ -92,6 +92,16 @@ export const PROJECTS: Project[] = [
     technologies: ["React", "FastAPI", "Python", "SQLite"],
     liveUrl: "https://resume-parser-ai-65ia.onrender.com",
     githubUrl: "https://github.com/EchoPhantom18/Resume_ParserAI"
+  },
+  {
+    id: "salessphere",
+    number: "05",
+    title: "SalesSphere",
+    category: "Analytics / Full-Stack",
+    description: "Executive sales & revenue analytics dashboard with live PostgreSQL data synchronization via Supabase, date filtering, dynamic KPI metrics, team collaboration tools, and CSV exports.",
+    technologies: ["React", "Tailwind CSS", "TypeScript", "Supabase", "PostgreSQL"],
+    liveUrl: "https://sales-dashboard-b0eu.onrender.com/",
+    githubUrl: "https://github.com/EchoPhantom18/SalesSphere"
   }
 ];
 
@@ -136,7 +146,7 @@ export const EXPERIENCE_TIMELINE: TimelineEntry[] = [
     period: "2025 — Present",
     role: "Full-Stack & AI Systems Developer",
     organization: "Independent Projects",
-    description: "Engineered high-impact software including DependGuard security scanner, MEDIVOICE healthcare intelligence, MIND_MIRROR AI, and Resume Parser AI.",
+    description: "Engineered high-impact software including SalesSphere executive sales dashboard, DependGuard security scanner, MEDIVOICE healthcare intelligence, MIND_MIRROR AI, and Resume Parser AI.",
     badge: "Building"
   }
 ];

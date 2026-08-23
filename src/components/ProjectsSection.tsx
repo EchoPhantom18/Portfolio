@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { PROJECTS, type Project } from '../data/portfolioData';
-import { ExternalLink, ShieldCheck, Brain, Activity, FileText, ArrowUpRight } from 'lucide-react';
+import { ExternalLink, ShieldCheck, Brain, Activity, FileText, ArrowUpRight, BarChart3 } from 'lucide-react';
 import { GithubIcon } from './Icons';
 
 export const ProjectsSection: React.FC = () => {
@@ -15,6 +15,8 @@ export const ProjectsSection: React.FC = () => {
         return <Activity className="w-4 h-4 text-amber-400" />;
       case 'resume-parser-ai':
         return <FileText className="w-4 h-4 text-amber-400" />;
+      case 'salessphere':
+        return <BarChart3 className="w-4 h-4 text-amber-400" />;
       default:
         return <Brain className="w-4 h-4 text-amber-400" />;
     }
