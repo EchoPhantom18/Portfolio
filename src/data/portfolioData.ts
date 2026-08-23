@@ -33,7 +33,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     category: "AI / ML",
-    skills: ["Machine Learning", "AI Applications", "Data Analysis", "Python ML ecosystem"]
+    skills: ["Machine Learning", "AI Applications", "TensorFlow Ecosystem", "Python ML Stack"]
   },
   {
     category: "Tools & Security",
@@ -119,11 +119,18 @@ export const EXPERIENCE_TIMELINE: TimelineEntry[] = [
     badge: "Microsoft Certification"
   },
   {
+    period: "March 14–15, 2026",
+    role: "HackCrux 2026 — AI & ML Hackathon",
+    organization: "LNMIIT • TensorFlow User Group Jaipur",
+    description: "Participated in HackCrux V2.0.0 technical hackathon, recognized for technical innovation, AI applications, and collaborative engineering.",
+    badge: "AI Hackathon"
+  },
+  {
     period: "2026",
     role: "INTRUSION X SE — 36-Hour Cybersecurity Hackathon",
     organization: "Cyberonites • GLA University",
     description: "Participated in a 36-hour technical cybersecurity hackathon emphasizing practical security skills, vulnerability assessment, and awareness across multiple security domains.",
-    badge: "Hackathon & Security"
+    badge: "Cybersecurity Hackathon"
   },
   {
     period: "2025 — Present",
@@ -163,6 +170,17 @@ export const CERTIFICATIONS: CertificateItem[] = [
     skills: ["Azure Cloud", "Cloud Architecture", "Cloud Security", "Workload Management"]
   },
   {
+    id: "hackcrux-2026",
+    title: "HackCrux 2026 — AI & Technical Hackathon",
+    issuer: "LNMIIT & TensorFlow User Group Jaipur",
+    date: "March 14–15, 2026",
+    image: "/certificates/hackcrux_2026.jpg",
+    description: "Certificate of Participation for HackCrux V2.0.0 hackathon organized by LNMIIT and TensorFlow User Group Jaipur, recognizing outstanding innovation, technical brilliance, and teamwork.",
+    category: "AI & Hackathons",
+    badgeText: "TensorFlow & LNMIIT",
+    skills: ["TensorFlow", "AI Innovation", "Hackathon Prototyping", "Team Building"]
+  },
+  {
     id: "intrusion-x-se",
     title: "INTRUSION X SE — Cybersecurity Hackathon",
     issuer: "Cyberonites • GLA University Mathura",
@@ -170,7 +188,7 @@ export const CERTIFICATIONS: CertificateItem[] = [
     image: "/certificates/intrusion_x_se.jpg",
     description: "Certificate of Participation for completing a 36-hour technical cybersecurity hackathon focused on vulnerability assessment, practical security skills, and multi-domain defense strategies.",
     category: "Cybersecurity & Hackathons",
-    badgeText: "Hackathon Certificate",
-    skills: ["Cybersecurity", "Vulnerability Analysis", "Ethical Hacking Concepts", "Team Problem Solving"]
+    badgeText: "Cybersecurity Hackathon",
+    skills: ["Cybersecurity", "Vulnerability Analysis", "Ethical Hacking Concepts", "Defense Strategies"]
   }
 ];
