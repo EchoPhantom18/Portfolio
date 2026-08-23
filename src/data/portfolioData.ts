@@ -7,7 +7,7 @@ export const PERSONAL_INFO = {
   university: "GLA University, Mathura",
   role: "Developer • AI/ML Enthusiast • Problem Solver",
   description: "Building practical software and AI-powered solutions with a focus on clean design, intelligent systems, and real-world impact.",
-  aboutText: "I am a B.Tech CSE student specializing in AI & ML who enjoys building full-stack applications, AI-powered tools, and practical software projects.",
+  aboutText: "I am a B.Tech CSE student specializing in AI & ML at GLA University, Mathura who enjoys building full-stack applications, AI-powered tools, cybersecurity utilities, and practical software projects.",
   email: "varmatanmay30@gmail.com",
 };
 
@@ -36,8 +36,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: ["Machine Learning", "AI Applications", "Data Analysis", "Python ML ecosystem"]
   },
   {
-    category: "Tools",
-    skills: ["Git", "GitHub", "VS Code", "REST APIs"]
+    category: "Tools & Security",
+    skills: ["Git", "GitHub", "VS Code", "REST APIs", "Azure Cloud", "Vulnerability Analysis"]
   }
 ];
 
@@ -108,21 +108,69 @@ export const EXPERIENCE_TIMELINE: TimelineEntry[] = [
     period: "2025 — Present",
     role: "B.Tech CSE — AI & ML",
     organization: "GLA University, Mathura",
-    description: "Specializing in Artificial Intelligence, Machine Learning algorithms, and Full-Stack Engineering principles.",
-    badge: "Undergraduate"
+    description: "Pursuing Computer Science Engineering specializing in Artificial Intelligence, Machine Learning, Data Structures, and Full-Stack Engineering.",
+    badge: "Education"
+  },
+  {
+    period: "May 21, 2026",
+    role: "Microsoft Certified: Azure Fundamentals (AZ-900)",
+    organization: "Microsoft",
+    description: "Official certification validating core cloud concepts, Azure architecture, cloud security, compliance, and cloud workload management. Verification Code: MuXH-sF7K.",
+    badge: "Microsoft Certification"
+  },
+  {
+    period: "2026",
+    role: "INTRUSION X SE — 36-Hour Cybersecurity Hackathon",
+    organization: "Cyberonites • GLA University",
+    description: "Participated in a 36-hour technical cybersecurity hackathon emphasizing practical security skills, vulnerability assessment, and awareness across multiple security domains.",
+    badge: "Hackathon & Security"
   },
   {
     period: "2025 — Present",
-    role: "Full-Stack & AI Project Engineering",
-    organization: "Independent Open-Source Build",
-    description: "Engineered high-impact applications including DependGuard security scanner, MEDIVOICE healthcare intelligence, MIND_MIRROR AI, and Resume Parser AI.",
+    role: "Full-Stack & AI Systems Developer",
+    organization: "Independent Projects",
+    description: "Engineered high-impact software including DependGuard security scanner, MEDIVOICE healthcare intelligence, MIND_MIRROR AI, and Resume Parser AI.",
     badge: "Building"
+  }
+];
+
+export interface CertificateItem {
+  id: string;
+  title: string;
+  issuer: string;
+  date: string;
+  credentialId?: string;
+  verifyUrl?: string;
+  image: string;
+  description: string;
+  category: string;
+  badgeText: string;
+  skills: string[];
+}
+
+export const CERTIFICATIONS: CertificateItem[] = [
+  {
+    id: "azure-az900",
+    title: "Microsoft Certified: Azure Fundamentals (AZ-900)",
+    issuer: "Microsoft",
+    date: "May 21, 2026",
+    credentialId: "MuXH-sF7K",
+    verifyUrl: "https://verify.certiport.com",
+    image: "/certificates/azure_az900.jpg",
+    description: "Official certification by Microsoft validating foundational knowledge of cloud services, Azure architecture, security, privacy, compliance, and cloud computing principles.",
+    category: "Cloud Computing & AI",
+    badgeText: "Microsoft Certified",
+    skills: ["Azure Cloud", "Cloud Architecture", "Cloud Security", "Workload Management"]
   },
   {
-    period: "Certified",
-    role: "Microsoft Azure Fundamentals (AZ-900)",
-    organization: "Microsoft",
-    description: "Validated fundamental cloud concepts, Azure security, compliance, core services, and AI/cloud workload management.",
-    badge: "Certification"
+    id: "intrusion-x-se",
+    title: "INTRUSION X SE — Cybersecurity Hackathon",
+    issuer: "Cyberonites • GLA University Mathura",
+    date: "2026",
+    image: "/certificates/intrusion_x_se.jpg",
+    description: "Certificate of Participation for completing a 36-hour technical cybersecurity hackathon focused on vulnerability assessment, practical security skills, and multi-domain defense strategies.",
+    category: "Cybersecurity & Hackathons",
+    badgeText: "Hackathon Certificate",
+    skills: ["Cybersecurity", "Vulnerability Analysis", "Ethical Hacking Concepts", "Team Problem Solving"]
   }
 ];
